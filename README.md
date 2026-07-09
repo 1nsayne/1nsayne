@@ -71,23 +71,6 @@
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="180em" src="https://github-stats-extended.vercel.app/api?username=https://github.com/1nsayne&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Eljan Ajento (1nsayne)'s GitHub stats" />
-<img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=https://github.com/1nsayne&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
-
-</div>
-
-<div align="center">
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=https://github.com/1nsayne&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
-
-</div>
-
----
-
 ## 🚀 Featured Projects
 
 <div align="center">
@@ -95,13 +78,13 @@
 <table cellspacing="10" cellpadding="0" border="0">
   <tr>
     <td>
-      <a href="https://github.com/https://github.com/1nsayne/repo-name">
-        <img src="https://github-stats-extended.vercel.app/api/pin/?username=https://github.com/1nsayne&repo=repo-name&theme=tokyonight&hide_border=true&description_lines_count=1" alt="ReadMe Card" width="400" height="120" />
+      <a href="https://github.com/https://github.com/1nsayne/HR-Ticketing-System">
+        <img src="https://github-stats-extended.vercel.app/api/pin/?username=https://github.com/1nsayne&repo=HR-Ticketing-System&theme=tokyonight&hide_border=true&description_lines_count=1" alt="ReadMe Card" width="400" height="120" />
       </a>
     </td>
     <td>
-      <a href="https://github.com/https://github.com/1nsayne/another-repo">
-        <img src="https://github-stats-extended.vercel.app/api/pin/?username=https://github.com/1nsayne&repo=another-repo&theme=tokyonight&hide_border=true&description_lines_count=1" alt="ReadMe Card" width="400" height="120" />
+      <a href="https://github.com/https://github.com/1nsayne/Say-it.-Not-just-you ">
+        <img src="https://github-stats-extended.vercel.app/api/pin/?username=https://github.com/1nsayne&repo=Say-it.-Not-just-you &theme=tokyonight&hide_border=true&description_lines_count=1" alt="ReadMe Card" width="400" height="120" />
       </a>
     </td>
   </tr>
