@@ -75,23 +75,25 @@
 
 <div align="center">
 
-<table cellspacing="10" cellpadding="0" border="0">
-  <tr>
-    <td>
-      <a href="https://github.com/https://github.com/1nsayne/HR-Ticketing-System">
-        <img src="https://github-stats-extended.vercel.app/api/pin/?username=https://github.com/1nsayne&repo=HR-Ticketing-System&theme=tokyonight&hide_border=true&description_lines_count=1" alt="ReadMe Card" width="400" height="120" />
-      </a>
-    </td>
-    <td>
-      <a href="https://github.com/https://github.com/1nsayne/Say-it.-Not-just-you ">
-        <img src="https://github-stats-extended.vercel.app/api/pin/?username=https://github.com/1nsayne&repo=Say-it.-Not-just-you &theme=tokyonight&hide_border=true&description_lines_count=1" alt="ReadMe Card" width="400" height="120" />
-      </a>
-    </td>
-  </tr>
+<table>
+<tr>
+
+<td align="center">
+<a href="https://github.com/1nsayne/HR-Ticketing-System">
+<img src="https://github-stats-extended.vercel.app/api/pin/?username=1nsayne&repo=HR-Ticketing-System&theme=tokyonight&hide_border=true&description_lines_count=1" width="400" />
+</a>
+</td>
+
+<td align="center">
+<a href="https://github.com/1nsayne/Say-it.-Not-just-you">
+<img src="https://github-stats-extended.vercel.app/api/pin/?username=1nsayne&repo=Say-it.-Not-just-you&theme=tokyonight&hide_border=true&description_lines_count=1" width="400" />
+</a>
+</td>
+
+</tr>
 </table>
 
 </div>
-
 ---
 
 ## 🤝 Connect With Me
