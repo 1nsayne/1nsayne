@@ -1,118 +1,61 @@
-<!-- Animated typing header -->
-<div align="center">
+<div align="left">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=58a6ff&center=true&vCenter=true&multiline=true&repeat=true&width=1000&height=100&lines=Hey+there+%F0%9F%91%8B%2C+I'm+Eljan%20Ajento%20(1nsayne);Full-Stack%20Developer+%7C+Building+cool+stuff)](https://git.io/typing-svg)
+# Eljan Ajento
 
-</div>
+**Full-Stack Web & Android Developer · IT Support · Aspiring SOC Analyst**  
+Camarines Norte, Philippines · BS Information Technology, University of Camarines Norte
 
----
-
-## 🧑‍💻 About Me
-
-- 🔭 I'm currently working on **HR Ticketing System (DMTS)**
-- 🌱 I'm currently learning **React, TypeScript, Vite, Firebase ,Auth, Firebase, Firestore, Supabase, HTML5, CSS3, JavaScript, Git, GitHub**
-
-- 📫 How to reach me: **eljanajento2003@gmail.com**
-
----
-
-## 🛠️ Tech Stack
-
-**Languages**
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-**Frameworks & Libraries**
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Radix UI](https://img.shields.io/badge/Radix_UI-161618?style=for-the-badge&logo=radixui&logoColor=white)
-
-**Backend & APIs**
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-
-**AI, ML & Data Science**
-
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-
-**Databases & Cache**
-
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
-
-**Software & Tools**
-
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-
-**Cloud & DevOps**
-
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
-
----
-
-## 🚀 Featured Projects
-
-<div align="center">
-
-<table>
-<tr>
-
-<td align="center">
-<a href="https://github.com/1nsayne/HR-Ticketing-System">
-<img src="https://github-stats-extended.vercel.app/api/pin/?username=1nsayne&repo=HR-Ticketing-System&theme=tokyonight&hide_border=true&description_lines_count=1" width="400" />
-</a>
-</td>
-
-<td align="center">
-<a href="https://github.com/1nsayne/Say-it.-Not-just-you">
-<img src="https://github-stats-extended.vercel.app/api/pin/?username=1nsayne&repo=Say-it.-Not-just-you&theme=tokyonight&hide_border=true&description_lines_count=1" width="400" />
-</a>
-</td>
-
-</tr>
-</table>
-
-</div>
----
-
-## 🤝 Connect With Me
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/in/eljan-ajento)
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white)](https://eljan-ajento.vercel.app/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:eljanajento2003@gmail.com)
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://facebook.com/1nsayne)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/_yashiooo/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-eljan--ajento.vercel.app-18181B?style=flat-square&logo=vercel&logoColor=white)](https://eljan-ajento.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-eljan--ajento-18181B?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/eljan-ajento)
+[![Email](https://img.shields.io/badge/Email-eljanajento2003%40gmail.com-18181B?style=flat-square&logo=gmail&logoColor=white)](mailto:eljanajento2003@gmail.com)
+[![Ko-fi](https://img.shields.io/badge/Support-Ko--fi-18181B?style=flat-square&logo=kofi&logoColor=white)](https://ko-fi.com/1nsayne)
 
 </div>
 
 ---
 
-<div align="center">
+### About
 
-![Profile Views](https://komarev.com/ghpvc/?username=https://github.com/1nsayne&color=58a6ff&style=flat-square&label=Profile+Views)
+I design and build full-stack web applications, internal business tools, and native Android software with an emphasis on clean UI, practical performance, and secure architecture.
 
-</div>
+- **Recent Work:** Built [**Audra**](https://github.com/1nsayne/Audra) — an open-source native Android music player (`Kotlin`, `Jetpack Compose`, `Media3`) alongside its Next.js web portal ([audra-player.vercel.app](https://audra-player.vercel.app)).
+- **Industry Experience:** IT & Frontend Developer Intern at **Digital Minds BPO Services Inc.** (Feb – May 2026), shipping internal HR ticketing workflows, role-based access control, and React/TypeScript interfaces serving ~300 employees.
+- **Current Focus:** Modern full-stack engineering (`Next.js`, `React`, `TypeScript`, `Firebase`, `Supabase`), native Android development (`Kotlin`), and defensive cybersecurity / SOC fundamentals.
+
+---
+
+### Featured Projects
+
+| Project | Overview | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| [**Audra**](https://github.com/1nsayne/Audra) | Native Android audiophile music player with local Hi-Res playback, 6 live Now Playing visualizers, 10-band DSP EQ, synced lyrics, AES-256-GCM Keystore security, and signed in-app updates. | `Kotlin` `Jetpack Compose` `Media3` `Next.js` `TypeScript` | [Website](https://audra-player.vercel.app) · [Releases](https://github.com/1nsayne/Audra/releases/latest) |
+| [**HRIS / HR Ticketing (DMTS)**](https://github.com/1nsayne/HRIS-Web-Application) | Internal HR support & employee workflow platform built for ~300 employees covering ticket tracking, records, archives, and role-based access control. | `React` `TypeScript` `Vite` `Firebase` `Supabase` | [Repository](https://github.com/1nsayne/HRIS-Web-Application) |
+| [**Say It, Not Just You**](https://github.com/1nsayne/Say-it.-Not-just-you) | Anonymous community message board supporting real-time posts, reactions, search, and discussions without requiring an account. | `React` `TypeScript` `Vite` `Firestore` | [Live Site](https://say-it-not-just-you.vercel.app) · [Repository](https://github.com/1nsayne/Say-it.-Not-just-you) |
+| [**Developer Portfolio**](https://github.com/1nsayne/Portfolio) | Personal portfolio featuring experience timeline, project case studies, dark/light themes, and downloadable resume. | `HTML5` `CSS3` `JavaScript` `Vercel` | [Live Site](https://eljan-ajento.vercel.app) · [Repository](https://github.com/1nsayne/Portfolio) |
+
+---
+
+### Technical Stack
+
+| Area | Technologies |
+| :--- | :--- |
+| **Languages** | ![TypeScript](https://img.shields.io/badge/TypeScript-18181B?style=flat-square&logo=typescript&logoColor=3178C6) ![JavaScript](https://img.shields.io/badge/JavaScript-18181B?style=flat-square&logo=javascript&logoColor=F7DF1E) ![Kotlin](https://img.shields.io/badge/Kotlin-18181B?style=flat-square&logo=kotlin&logoColor=7F52FF) ![Python](https://img.shields.io/badge/Python-18181B?style=flat-square&logo=python&logoColor=3776AB) ![Java](https://img.shields.io/badge/Java-18181B?style=flat-square&logo=openjdk&logoColor=ED8B00) ![C#](https://img.shields.io/badge/C%23-18181B?style=flat-square&logo=dotnet&logoColor=512BD4) ![PHP](https://img.shields.io/badge/PHP-18181B?style=flat-square&logo=php&logoColor=777BB4) ![SQL](https://img.shields.io/badge/SQL-18181B?style=flat-square&logo=postgresql&logoColor=4169E1) |
+| **Frontend & Mobile** | ![React](https://img.shields.io/badge/React-18181B?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-18181B?style=flat-square&logo=nextdotjs&logoColor=white) ![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-18181B?style=flat-square&logo=jetpackcompose&logoColor=4285F4) ![Android](https://img.shields.io/badge/Android-18181B?style=flat-square&logo=android&logoColor=3DDC84) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-18181B?style=flat-square&logo=tailwindcss&logoColor=06B6D4) ![Vite](https://img.shields.io/badge/Vite-18181B?style=flat-square&logo=vite&logoColor=646CFF) |
+| **Backend & Data** | ![Node.js](https://img.shields.io/badge/Node.js-18181B?style=flat-square&logo=nodedotjs&logoColor=339933) ![Express](https://img.shields.io/badge/Express-18181B?style=flat-square&logo=express&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-18181B?style=flat-square&logo=fastapi&logoColor=009688) ![Laravel](https://img.shields.io/badge/Laravel-18181B?style=flat-square&logo=laravel&logoColor=FF2D20) ![Firebase](https://img.shields.io/badge/Firebase-18181B?style=flat-square&logo=firebase&logoColor=FFCA28) ![Supabase](https://img.shields.io/badge/Supabase-18181B?style=flat-square&logo=supabase&logoColor=3FCF8E) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-18181B?style=flat-square&logo=postgresql&logoColor=4169E1) ![MySQL](https://img.shields.io/badge/MySQL-18181B?style=flat-square&logo=mysql&logoColor=4479A1) ![SQLite](https://img.shields.io/badge/SQLite-18181B?style=flat-square&logo=sqlite&logoColor=003B57) |
+| **Cloud & Tooling** | ![Vercel](https://img.shields.io/badge/Vercel-18181B?style=flat-square&logo=vercel&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-18181B?style=flat-square&logo=cloudflare&logoColor=F38020) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-18181B?style=flat-square&logo=githubactions&logoColor=2088FF) ![Git](https://img.shields.io/badge/Git-18181B?style=flat-square&logo=git&logoColor=F05032) |
+
+---
+
+### Experience & Education
+
+- **Freelance Web & App Developer** — Self-Employed *(2024 – Present)*  
+  Building custom full-stack web apps, internal dashboards, and native Android applications with cloud authentication, databases, and automated deployments.
+- **IT Intern** — Digital Minds BPO Services Inc. *(Feb 2026 – May 2026)*  
+  Developed React/TypeScript internal tools, role-based access workflows, and HR ticket monitoring for ~300 employees.
+- **BS in Information Technology** — University of Camarines Norte *(2022 – 2026)*
+
+---
+
+### Connect
+
+[Portfolio](https://eljan-ajento.vercel.app) · [LinkedIn](https://linkedin.com/in/eljan-ajento) · [Email](mailto:eljanajento2003@gmail.com) · [Facebook](https://facebook.com/1nsayne) · [Instagram](https://www.instagram.com/_yashiooo/) · [Ko-fi](https://ko-fi.com/1nsayne)
